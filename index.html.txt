@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Secure Password Generator & Strength Checker</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- GOOGLE ADSENSE CODE WILL GO RIGHT HERE IN THE FUTURE -->
+</head>
+<body>
+    <div class="container">
+        <h1>Secure Password Generator</h1>
+        <p>Create strong, randomized passwords instantly to secure your online accounts.</p>
+
+        <!-- Output Screen -->
+        <div class="result-container">
+            <input type="text" id="password-display" readonly placeholder="Your generated password">
+            <button id="copy-btn">Copy</button>
+        </div>
+
+        <!-- Strength Meter Bar -->
+        <div class="strength-meter">
+            <div id="strength-bar"></div>
+        </div>
+        <p class="strength-text">Strength: <span id="strength-label">Empty</span></p>
+
+        <!-- Custom Settings -->
+        <div class="settings">
+            <div class="setting-item">
+                <label>Password Length: <span id="length-val">12</span></label>
+                <input type="range" id="length-slider" min="6" max="30" value="12">
+            </div>
+
+            <div class="setting-item checkbox-group">
+                <label><input type="checkbox" id="uppercase" checked> Include Uppercase (A-Z)</label>
+                <label><input type="checkbox" id="lowercase" checked> Include Lowercase (a-z)</label>
+                <label><input type="checkbox" id="numbers" checked> Include Numbers (0-9)</label>
+                <label><input type="checkbox" id="symbols" checked> Include Symbols (!@#$%^&*)</label>
+            </div>
+        </div>
+
+        <button id="generate-btn" class="main-btn">Generate Password</button>
+    </div>
+
+    <!-- Simple Navigation for Legal Pages (Crucial for AdSense approval!) -->
+    <footer>
+        <a href="#privacy">Privacy Policy</a> | 
+        <a href="#terms">Terms of Service</a> | 
+        <a href="#contact">Contact Us</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
